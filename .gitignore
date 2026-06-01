@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.xlsx
+_progress_*.json
+_sync_state.json
+_review.json
+sample_pdfs/
+organized_pdfs/
